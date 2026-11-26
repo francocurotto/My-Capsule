@@ -1,0 +1,15 @@
+# Franco's Capsule
+
+Hi Geminispace! My name is Franco. If you want to know more about me is better to check my website.
+
+=> https://francocurotto.com
+
+You can also contact me at my email.
+
+=> mailto:francocurotto@gmail.com
+
+Here I'll mainly try to write gemlogs, (Gemini equivalent to blogs).
+
+## Gemlogs
+
+=> 2026-11-26_test.gmi First test gemlog
