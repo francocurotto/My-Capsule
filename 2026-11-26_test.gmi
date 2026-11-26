@@ -1,4 +1,4 @@
-# ⚠️  TESTING! TESTING! ⚠️
+# ⚠️ TESTING! TESTING! ⚠️
 
 => main.gmi 🏠 HOME
 
