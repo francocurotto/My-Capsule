@@ -1,5 +1,5 @@
 # ⚠️ TESTING! TESTING! ⚠️
 
-=> index.gmi 🏠 HOME
+=> ../index.gmi 🏠 HOME
 
 Groud control to major Tom! Can you listen Major Tom?
