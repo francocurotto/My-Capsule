@@ -1,0 +1,28 @@
+=> ../index.gmi 🏠 HOME
+
+# Why Write on Gemini ❔
+I decided to write posts on Gemini, the protocol (not the Google's AI), instead of doing it on a traditional website. To understand why would someone would do that (and many people do), one must first understand the protocol itself.
+
+## The Gemini Protocol
+If your are reading this you probably already know what Gemini is, but just in case you don't, I'll give it a few words without repeating what's all over the Web (and the Geminispace!)
+
+Gemini is essentially an alternative to the Web on the internet. Instead of webpages, you have capsules, instead of blogs, there are gemlogs, you cannot use web browser like Chrome, you need another software like Lagrange.
+
+The most radical difference with the web is the simplicity. On Gemini there is only one thing you can share: TEXT. Gemini does not allow for capsules to have images, videos, animations, and even basic text enhancing elements like colors, bold, italics, etc.
+
+There is also very limited interactions, only links (ok, there is also text input, but for the most part is not used). You can think of it like a read only internet.
+
+## The Beauty on the Simplicity
+You may be wondering what is the appeal in such a limited protocol. The answer is simple, when there is not much aside of reading/writing text, what you end up doing is... reading and writing text.
+
+There are no a thousand elements in the screen trying to catch your attention, so you can focus on the text. I love reading, but the modern web is pretty hostile to text information (most website in any case).
+
+From the writing point of view this is also and advantage. When I was building my website, I was wasting a lot of time on the cosmetics, what the background color should be, how should the navigation bar should look like, which font to use, should I change the link hover animation, etc. Even for the most simple of websites you have to make these decisions, because the presentation is left the website owner. In Gemini, you just share text, and the presentation is left to the Gemini client/browser. If the user want to use the client defaults, perfect, if they doesn't like it, they can change the appearance settings and it will apply to all the capsules.
+
+## "But no one will read your posts"
+This is one of the most common criticisms for Gemini, there is just not enough people in the Geminispace. Alas, that is the curse of the network effect, once a network is big enough (the Web) is difficult to break it into another network. But visibility is not something that care much of, I mostly plan to write this gemlogs, for me as much as for the rest. If someone find them useful, great! If not, this is at least a therapeutic personal diary.
+
+## Final Words
+The sole fact that I could finish this first gemlog on my first try, while I was never able to finish a blog on me website, tells me I'm on a good track. I have some ideas for future gemlogs, so I hope to write some soon. And if you find some of it interesting, you can tell me via email! (because Gemini does not have comment section 😛).
+
+=> ../index.gmi 🏠 HOME
