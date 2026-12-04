@@ -12,5 +12,5 @@ Here I'll mainly try to write gemlogs, (Gemini equivalent to blogs).
 
 ## Gemlogs
 
-=> 2026-11-26_test/test.gmi 2026-11-26 First test gemlog
 => 2026-11-30_why_gemini/why_gemini.gmi 2026-11-26 Why Gemini
+=> 2026-11-26_test/test.gmi 2026-11-26 First test gemlog
