@@ -1,6 +1,8 @@
 => ../index.gmi 🏠 HOME
 
 # Why Write on Gemini ❔
+2026-12-03
+
 I decided to write posts on Gemini, the protocol (not Google's AI), instead of doing it on a traditional website. To understand why someone would do that (and many people do), one must first understand the protocol itself.
 
 ## The Gemini Protocol
