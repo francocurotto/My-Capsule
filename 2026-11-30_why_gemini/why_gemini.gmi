@@ -8,14 +8,14 @@ If you are reading this, you probably already know what Gemini is, but just in c
 
 Gemini is essentially an alternative to the Web on the Internet. Instead of webpages, you have capsules; instead of blogs, there are gemlogs; you cannot use a web browser like Chrome, you need other software like Lagrange.
 
-The most radical difference with the web is the simplicity. On Gemini there is only one thing you can share: TEXT. Gemini does not allow for capsules to have images, videos, animations, and even basic text enhancing elements like colors, bold, italics, etc.
+The most radical difference with the web is the simplicity. On Gemini there is only one thing you can share: Text. Gemini does not allow for capsules to have images, videos, animations, and even basic text enhancing elements like colors, bold, italics, etc.
 
 There are also very limited interactions, only links (ok, there is also text input, but for the most part it is not used). You can think of it like a read-only internet.
 
 ## The Beauty in the Simplicity
 You may be wondering what the appeal of such a limited protocol is. The answer is simple, when there is not much aside from reading/writing text, what you end up doing is... reading and writing text.
 
-There are no a thousand elements on the screen trying to catch your attention, so you can focus on the text. I love reading, but the modern web is pretty hostile to text information (most websites in any case).
+There are no a thousand elements on the screen trying to catch your attention, so you can focus on the text. I love reading, but the modern web is pretty hostile to textual information (most websites in any case).
 
 From the writing point of view, this is also an advantage. When I was building my website, I was wasting a lot of time on the cosmetics, what the background color should be, what the navigation bar should look like, which font to use, whether to change the link hover animation, etc. Even for the simplest of websites you have to make these decisions, because the presentation is left to the website owner. In Gemini, you just share text, and the presentation is left to the Gemini client/browser. If the user wants to use the client defaults, perfect; if they don't like it, they can change the appearance settings, and it will apply to all the capsules.
 
