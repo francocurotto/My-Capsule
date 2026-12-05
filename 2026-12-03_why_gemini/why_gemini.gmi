@@ -1,5 +1,3 @@
-=> ../index.gmi 🏠 HOME
-
 # Why Write on Gemini ❔
 2026-12-03
 
@@ -26,5 +24,3 @@ This is one of the most common criticisms of Gemini, there are just not enough p
 
 ## Final Words
 The sole fact that I could finish this first gemlog on my first try, while I was never able to finish a blog on my website, tells me I'm on a good track. I have some ideas for future gemlogs, so I hope to write some soon (famous last words). And if you find some of it interesting, you can tell me via email! (because Gemini does not have comment section 😛).
-
-=> ../index.gmi 🏠 HOME

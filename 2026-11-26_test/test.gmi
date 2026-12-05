@@ -1,5 +1,3 @@
-=> ../index.gmi 🏠 HOME
-
 # ⚠️ TESTING! TESTING! ⚠️
 2026-11-26
 
