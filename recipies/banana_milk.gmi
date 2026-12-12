@@ -1,6 +1,6 @@
 # Banana Milk in Thermomix
 
-## Ingredients
+## 📋 Ingredients
 * 🍌 2 bananas
 * 🥛 500ml milk
 * 🥄 2 tsp sugar
@@ -8,6 +8,6 @@
 ## 🔢 Instructions
 1. Add ingredients and crush at [30s//s7].
 
-## Ideas
+## 💡 Ideas
 * Add 🧊 ice cubes for freshness.
 * Add cinnamon for more flavor.
