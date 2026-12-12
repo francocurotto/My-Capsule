@@ -1,4 +1,4 @@
 # 🗒️ Gemlog
 
-=> gemlog/2026-11-26_test/test.gmi
-=> gemlog/2026-12-03_gy_gemini/why_gemini.gmi
+=> gemlog/2026-12-03_why_gemini/why_gemini.gmi ❔ Why Gemini
+=> gemlog/2026-11-26_test/test.gmi ⚠️ Test
