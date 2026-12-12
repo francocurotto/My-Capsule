@@ -1,16 +1,12 @@
 # Franco's Capsule
 
-Hi Geminispace 👋! My name is Franco. If you want to know more about me is better to check my 🌐 website.
+Hi Geminispace 👋! My name is Franco.
 
-=> https://francocurotto.com
+## Content
+=> gemlog.gmi 🗒️ Gemlog
+=> recipies.gmi 🍲 Recipies
+=> jp_lyrics.gmi 🇯🇵 Japanese Lyrics
 
-You can also contact me at my  📧 email.
-
-=> mailto:francocurotto@gmail.com
-
-Here I'll mainly try to write gemlogs, (Gemini equivalent to blogs).
-
-## Gemlogs
-
-=> 2026-12-03_why_gemini/why_gemini.gmi 2026-12-03 Why Gemini
-=> 2026-11-26_test/test.gmi 2026-11-26 First test gemlog
+## Other Links
+=> https://francocurotto.com 🌐 Website
+=> mailto:francocurotto@gmail.com 📧 Email

@@ -1,0 +1,4 @@
+# 🍲 Recipies
+This is a list of my personal recipes. Mostly using the Themomix TM6.
+
+=> recipies/banana_milk.gmi 🍌 Banana Milk in Thermomix
