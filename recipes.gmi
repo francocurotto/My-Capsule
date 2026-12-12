@@ -1,6 +1,7 @@
 # 🍲 Recipies
 This is a list of my personal recipes. Mostly using the Themomix TM6.
 
+=> recipes/rice.gmi                🍚 Rice in Thermomix
 => recipes/banana_milk.gmi         🍌 Banana Milk in Thermomix
 => recipes/french_toasts.gmi       🍞 French Toasts in Pan
 => recipes/matcha_latte.gmi        🍵 Matcha Latte in Thermomix

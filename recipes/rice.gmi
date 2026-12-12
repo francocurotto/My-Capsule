@@ -1,0 +1,12 @@
+# 🌱 Rice in Thermomix
+
+## 📋 Ingredients
+* 🍚 300g rice
+* 💧 1000g water
+* 🧂 1 tsp salt
+* 🫒 1 tsp oil
+
+
+## 🔢 Instructions
+1. Add water, salt and olive.
+2. Add rice to basket and cook at [20m/100C/s4].
