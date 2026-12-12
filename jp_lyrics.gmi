@@ -1,0 +1,27 @@
+# 🇯🇵 Japanese Lyrics
+List of Japanese songs lyrics with English and Romaji translations for Japanese language practice.
+
+## 💃💃💃 Perfume
+=> jp_lyrics/polyrhythm.gmi          Polyrhythm
+=> jp_lyrics/chocolate_disco.gmi     Chocolate Disco
+=> jp_lyrics/macaroni.gmi            Macaroni
+=> jp_lyrics/one_room_disco.gmi      One Room Disco
+=> jp_lyrics/fushizen_na_girl.gmi    Fushizen Na Girl
+=> jp_lyrics/spice.gmi               Spice
+=> jp_lyrics/magic_of_love.gmi       Magic of Love
+=> jp_lyrics/party_maker.gmi         Party Maker
+=> jp_lyrics/display.gmi             DISPLAY
+=> jp_lyrics/miracle_worker.gmi      Miracle Worker
+=> jp_lyrics/next_stage_with_you.gmi Next Stage With You
+
+## 🎥 Movies
+=> jp_lyrics/part_of_your_world.gmi Part of your World
+
+## 💬 Anime
+=> jp_lyrics/hacking_to_the_gate.gmi Hacking to the Gate
+=> jp_lyrics/stay_alive.gmi          Stay Alive
+
+## 🧒 Kids
+=> jp_lyrics/computer_obaachan.gmi   Computer Obaachan
+=> jp_lyrics/hamigaki_jouzu_kana.gmi Hamigaki Jouzu Kana
+=> jp_lyrics/konnichiwa.gmi          Konnichiwa
